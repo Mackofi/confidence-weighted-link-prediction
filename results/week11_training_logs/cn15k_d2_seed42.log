@@ -1,0 +1,39 @@
+Using device: cuda
+{"epoch": 0, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.00032167011203786957, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.0}}, "selection_metric": 0.0}
+{"epoch": 1, "train_loss": 1.3852403801965862}
+{"epoch": 2, "train_loss": 1.3836892496327282}
+{"epoch": 3, "train_loss": 1.3827720142520308}
+{"epoch": 4, "train_loss": 1.3797963769314228}
+{"epoch": 5, "train_loss": 1.364044603359295, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.019398313652058453, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.01901864624592806}}, "selection_metric": 0.01901864624592806}
+{"epoch": 6, "train_loss": 1.3003448941932936}
+{"epoch": 7, "train_loss": 1.199614281072701}
+{"epoch": 8, "train_loss": 1.1013067384226398}
+{"epoch": 9, "train_loss": 0.9985568940245367}
+{"epoch": 10, "train_loss": 0.9009474693537831, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.06866665604432406, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.05846707320347313}}, "selection_metric": 0.05846707320347313}
+{"epoch": 11, "train_loss": 0.8149570604668489}
+{"epoch": 12, "train_loss": 0.7422611041578103}
+{"epoch": 13, "train_loss": 0.6801991197216835}
+{"epoch": 14, "train_loss": 0.627006212021167}
+{"epoch": 15, "train_loss": 0.5812446404647191, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.1045109600892797, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.07157075161356606}}, "selection_metric": 0.07157075161356606}
+{"epoch": 16, "train_loss": 0.5422424108876467}
+{"epoch": 17, "train_loss": 0.5057864958521375}
+{"epoch": 18, "train_loss": 0.475288310892462}
+{"epoch": 19, "train_loss": 0.4482847401044219}
+{"epoch": 20, "train_loss": 0.42333120957092657, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.11820701946775418, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.0756084892303981}}, "selection_metric": 0.0756084892303981}
+{"epoch": 21, "train_loss": 0.403024939963516}
+{"epoch": 22, "train_loss": 0.38467903973856726}
+{"epoch": 23, "train_loss": 0.3674829483028526}
+{"epoch": 24, "train_loss": 0.3518195415454273}
+{"epoch": 25, "train_loss": 0.3384300749905648, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.1230545748266565, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.07257856726397172}}, "selection_metric": 0.07257856726397172}
+{"epoch": 26, "train_loss": 0.3274661270869738}
+{"epoch": 27, "train_loss": 0.3156440997038108}
+{"epoch": 28, "train_loss": 0.30542748988915075}
+{"epoch": 29, "train_loss": 0.2963131641857311}
+{"epoch": 30, "train_loss": 0.28735304689522567, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.12592764062711617, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.06989277261027743}}, "selection_metric": 0.06989277261027743}
+{"epoch": 31, "train_loss": 0.28114847053536535}
+{"epoch": 32, "train_loss": 0.27383535542594384}
+{"epoch": 33, "train_loss": 0.2685156765551281}
+{"epoch": 34, "train_loss": 0.2622068876009064}
+{"epoch": 35, "train_loss": 0.2571276987753721, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.12773756022831123, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.06445363956457714}}, "selection_metric": 0.06445363956457714}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+Saved validation-only results to C:\Users\macko\egyetem\msc-onlab2\results\week11_cn15k_d2_seed42_e100\result.json

@@ -1,0 +1,16 @@
+{
+  "generator": "research/week12_report_artifacts.py",
+  "generator_sha256": "e1fd8b1236bd5614ecf1e83dec4685b5ab18ca9138136f706ef5886b32bd598d",
+  "inputs": {
+    "results/week11_final_evaluation.json": "cc4439f96d0c933aeb62c7ac28932ceed4b3e6c59e6b915dfbdf2189c8b8a3b1",
+    "results/week11_locked_checkpoints.json": "4be769f33228facdf9305969fb34f77eb0eb600d3b5c74c53e8a30ca2e278695",
+    "data/processed/cn15k/manifest.json": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+    "data/processed/fb15k237/manifest.json": "f6852463505725f2b41a419151be1c809a4fc8bb33e335739927bb962746f875"
+  },
+  "outputs": {
+    "fig_comparisons.pdf": "992ac73b76e6500915182c90e4d8c1fe1dc4b197995d8aa921d851a2dd2a610c",
+    "fig_curves.pdf": "a82f359b33a8b83df87cc07a704699d97e8f201475cd01d6dc6bed954de9cdff",
+    "results_macros.tex": "e4857e822e280036b87f2d540266c622f2cce0537f515b404193db61f0cfd394",
+    "table_main.tex": "f18414072281b463bc5a33ab72d38dcbf114edba27ff8b1451150d9c50cf7a97"
+  }
+}

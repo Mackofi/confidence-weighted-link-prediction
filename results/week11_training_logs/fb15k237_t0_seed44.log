@@ -1,0 +1,125 @@
+Using device: cuda
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 0, "validation": {"filtered_ranking": {"head": {"mrr": 0.0057372902520000935, "hits_at_1": 0.005135227661759671, "hits_at_3": 0.005249343832020997, "hits_at_10": 0.005705808513066302, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.005626557860523462, "hits_at_1": 0.0050211114914983455, "hits_at_3": 0.005249343832020997, "hits_at_10": 0.005819924683327628, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.005681924521923065, "hits_at_1": 0.005078169576629008, "hits_at_3": 0.005249343832020997, "hits_at_10": 0.005762866598196964, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.005681924521923065}
+{"epoch": 1, "train_loss": 9.325588752289292}
+{"epoch": 2, "train_loss": 7.923606653688209}
+{"epoch": 3, "train_loss": 6.861662864613213}
+{"epoch": 4, "train_loss": 5.618756065020288}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 5, "train_loss": 4.378228351681406, "validation": {"filtered_ranking": {"head": {"mrr": 0.0779789462685585, "hits_at_1": 0.03919890448476549, "hits_at_3": 0.08096542280041082, "hits_at_10": 0.15234508729887025, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2331341803073883, "hits_at_1": 0.15040511240442772, "hits_at_3": 0.26526303777245236, "hits_at_10": 0.3974666210201986, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.1555565744638443, "hits_at_1": 0.0948020084445966, "hits_at_3": 0.17311423028643158, "hits_at_10": 0.2749058541595344, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.1555565744638443}
+{"epoch": 6, "train_loss": 3.324224129504336}
+{"epoch": 7, "train_loss": 2.502187429348755}
+{"epoch": 8, "train_loss": 1.8849324569066401}
+{"epoch": 9, "train_loss": 1.4293097039767992}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 10, "train_loss": 1.1010361578153336, "validation": {"filtered_ranking": {"head": {"mrr": 0.07857219874858856, "hits_at_1": 0.03834303320780555, "hits_at_3": 0.08119365514093348, "hits_at_10": 0.1558256304918407, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.23235724866390228, "hits_at_1": 0.15051922857468902, "hits_at_3": 0.26109779755791396, "hits_at_10": 0.395526646125756, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.15546472370624542, "hits_at_1": 0.09443113089124729, "hits_at_3": 0.1711457263494237, "hits_at_10": 0.27567613830879834, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.15546472370624542}
+{"epoch": 11, "train_loss": 0.8712136273417126}
+{"epoch": 12, "train_loss": 0.7143108566085131}
+{"epoch": 13, "train_loss": 0.6086089753860163}
+{"epoch": 14, "train_loss": 0.5359307836606156}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 15, "train_loss": 0.4861053267008563, "validation": {"filtered_ranking": {"head": {"mrr": 0.08523289859294891, "hits_at_1": 0.04079653086842405, "hits_at_3": 0.09152116854958348, "hits_at_10": 0.16854958347597854, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2527303397655487, "hits_at_1": 0.16946251283806915, "hits_at_3": 0.2830651603332192, "hits_at_10": 0.4106470386853817, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.1689816117286682, "hits_at_1": 0.1051295218532466, "hits_at_3": 0.18729316444140134, "hits_at_10": 0.2895983110806801, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.1689816117286682}
+{"epoch": 16, "train_loss": 0.4500336020258921}
+{"epoch": 17, "train_loss": 0.42134618543354985}
+{"epoch": 18, "train_loss": 0.39972424891844777}
+{"epoch": 19, "train_loss": 0.3806282141009627}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 20, "train_loss": 0.36525660280820094, "validation": {"filtered_ranking": {"head": {"mrr": 0.09791706502437592, "hits_at_1": 0.049127011297500855, "hits_at_3": 0.10139221727718818, "hits_at_10": 0.19028871391076116, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2559741139411926, "hits_at_1": 0.17083190688120506, "hits_at_3": 0.28146753394956064, "hits_at_10": 0.42850621933127925, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.17694559693336487, "hits_at_1": 0.10997945908935296, "hits_at_3": 0.1914298756133744, "hits_at_10": 0.3093974666210202, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.17694559693336487}
+{"epoch": 21, "train_loss": 0.35121203695880276}
+{"epoch": 22, "train_loss": 0.3391640113309649}
+{"epoch": 23, "train_loss": 0.3283073898655024}
+{"epoch": 24, "train_loss": 0.31809706599981835}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 25, "train_loss": 0.3095937372458699, "validation": {"filtered_ranking": {"head": {"mrr": 0.10883582383394241, "hits_at_1": 0.055916923428049756, "hits_at_3": 0.11035033664270227, "hits_at_10": 0.2119707862604131, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.27159732580184937, "hits_at_1": 0.18144471071550838, "hits_at_3": 0.30086728289398607, "hits_at_10": 0.4504735821065845, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.19021658599376678, "hits_at_1": 0.11868081707177908, "hits_at_3": 0.20560880976834417, "hits_at_10": 0.3312221841834988, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.19021658599376678}
+{"epoch": 26, "train_loss": 0.30092568048960255}
+{"epoch": 27, "train_loss": 0.29441821794929746}
+{"epoch": 28, "train_loss": 0.2877461852607966}
+{"epoch": 29, "train_loss": 0.2810237651286537}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 30, "train_loss": 0.2745213260066537, "validation": {"filtered_ranking": {"head": {"mrr": 0.11671137809753418, "hits_at_1": 0.059682757046673515, "hits_at_3": 0.1192513979230857, "hits_at_10": 0.22874586328882804, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.27798447012901306, "hits_at_1": 0.18503937007874016, "hits_at_3": 0.307486020769143, "hits_at_10": 0.4662216136026475, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.19734792411327362, "hits_at_1": 0.12236106356270683, "hits_at_3": 0.21336870934611435, "hits_at_10": 0.34748373844573777, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.19734792411327362}
+{"epoch": 31, "train_loss": 0.26864460275405944}
+{"epoch": 32, "train_loss": 0.2627859565281998}
+{"epoch": 33, "train_loss": 0.25786992210389725}
+{"epoch": 34, "train_loss": 0.2534970461204025}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 35, "train_loss": 0.24897518878804675, "validation": {"filtered_ranking": {"head": {"mrr": 0.12395838648080826, "hits_at_1": 0.06458975236791054, "hits_at_3": 0.12906538856555974, "hits_at_10": 0.23747575031381946, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2869003117084503, "hits_at_1": 0.19217163072007304, "hits_at_3": 0.318155882688577, "hits_at_10": 0.4791167408421773, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.205429345369339, "hits_at_1": 0.1283806915439918, "hits_at_3": 0.22361063562706834, "hits_at_10": 0.3582962455779984, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.205429345369339}
+{"epoch": 36, "train_loss": 0.2449765365307043}
+{"epoch": 37, "train_loss": 0.2408495088986739}
+{"epoch": 38, "train_loss": 0.23598418390816817}
+{"epoch": 39, "train_loss": 0.23240845635509513}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 40, "train_loss": 0.22857105475991496, "validation": {"filtered_ranking": {"head": {"mrr": 0.12644439935684204, "hits_at_1": 0.06424740385712656, "hits_at_3": 0.130377724523565, "hits_at_10": 0.24922971585073606, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.29457956552505493, "hits_at_1": 0.19941800753166725, "hits_at_3": 0.32511696907451787, "hits_at_10": 0.48836015063334476, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.2105119824409485, "hits_at_1": 0.1318327056943969, "hits_at_3": 0.22774734679904143, "hits_at_10": 0.3687949332420404, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.2105119824409485}
+{"epoch": 41, "train_loss": 0.22531317114356886}
+{"epoch": 42, "train_loss": 0.22288906118603338}
+{"epoch": 43, "train_loss": 0.21994933736251368}
+{"epoch": 44, "train_loss": 0.21794994126456296}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 45, "train_loss": 0.21563755520887523, "validation": {"filtered_ranking": {"head": {"mrr": 0.13213424384593964, "hits_at_1": 0.06824146981627296, "hits_at_3": 0.13813762410133515, "hits_at_10": 0.2606983909619993, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.3053196668624878, "hits_at_1": 0.20831906881205067, "hits_at_3": 0.3382403286545704, "hits_at_10": 0.500513522766176, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.2187269628047943, "hits_at_1": 0.13828026931416182, "hits_at_3": 0.23818897637795275, "hits_at_10": 0.38060595686408766, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.2187269628047943}
+{"epoch": 46, "train_loss": 0.21397369434275715}
+{"epoch": 47, "train_loss": 0.21128477716428182}
+{"epoch": 48, "train_loss": 0.21000394671648845}
+{"epoch": 49, "train_loss": 0.2086979183421417}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 50, "train_loss": 0.2077618967921, "validation": {"filtered_ranking": {"head": {"mrr": 0.13499198853969574, "hits_at_1": 0.06943968960401689, "hits_at_3": 0.14304461942257218, "hits_at_10": 0.2644071664954924, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.31043848395347595, "hits_at_1": 0.21385370306972498, "hits_at_3": 0.34423142759328995, "hits_at_10": 0.5046787629807143, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.22271521389484406, "hits_at_1": 0.14164669633687094, "hits_at_3": 0.24363802350793107, "hits_at_10": 0.3845429647381034, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.22271521389484406}
+{"epoch": 51, "train_loss": 0.2059698681174628}
+{"epoch": 52, "train_loss": 0.20500110541460168}
+{"epoch": 53, "train_loss": 0.20404014734237225}
+{"epoch": 54, "train_loss": 0.20302379523605135}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 55, "train_loss": 0.2021895342901309, "validation": {"filtered_ranking": {"head": {"mrr": 0.1372418850660324, "hits_at_1": 0.07137966449845944, "hits_at_3": 0.14429989729544676, "hits_at_10": 0.26651831564532696, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.31676408648490906, "hits_at_1": 0.2211000798813192, "hits_at_3": 0.34759785461599907, "hits_at_10": 0.5068469702156796, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.22700299322605133, "hits_at_1": 0.14623987218988932, "hits_at_3": 0.24594887595572293, "hits_at_10": 0.38668264293050325, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.22700299322605133}
+{"epoch": 56, "train_loss": 0.2007766322116023}
+{"epoch": 57, "train_loss": 0.2005691120433231}
+{"epoch": 58, "train_loss": 0.20057761300072974}
+{"epoch": 59, "train_loss": 0.19916562432644638}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 60, "train_loss": 0.1983495432634683, "validation": {"filtered_ranking": {"head": {"mrr": 0.1406545639038086, "hits_at_1": 0.07354787173342463, "hits_at_3": 0.14869336985050782, "hits_at_10": 0.2776446422458062, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.32253485918045044, "hits_at_1": 0.22509414584046558, "hits_at_3": 0.35746890334360376, "hits_at_10": 0.5197420974552094, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23159471154212952, "hits_at_1": 0.1493210087869451, "hits_at_3": 0.2530811365970558, "hits_at_10": 0.3986933698505078, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23159471154212952}
+{"epoch": 61, "train_loss": 0.19841749039525233}
+{"epoch": 62, "train_loss": 0.1979611779989491}
+{"epoch": 63, "train_loss": 0.19765252666081917}
+{"epoch": 64, "train_loss": 0.19728078905208882}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 65, "train_loss": 0.19675274073410623, "validation": {"filtered_ranking": {"head": {"mrr": 0.1405383199453354, "hits_at_1": 0.07263494237133401, "hits_at_3": 0.1488645441058998, "hits_at_10": 0.27667465479858494, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.32627367973327637, "hits_at_1": 0.22903115371448135, "hits_at_3": 0.36226178249457947, "hits_at_10": 0.5185438776674655, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23340600728988647, "hits_at_1": 0.15083304804290767, "hits_at_3": 0.25556316330023965, "hits_at_10": 0.3976092662330252, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23340600728988647}
+{"epoch": 66, "train_loss": 0.1955924153676219}
+{"epoch": 67, "train_loss": 0.19553135327915833}
+{"epoch": 68, "train_loss": 0.19526651445263185}
+{"epoch": 69, "train_loss": 0.19460412222077003}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 70, "train_loss": 0.19504267480132303, "validation": {"filtered_ranking": {"head": {"mrr": 0.1411772072315216, "hits_at_1": 0.07383316215907794, "hits_at_3": 0.14766632431815588, "hits_at_10": 0.27850051352276617, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.3235647976398468, "hits_at_1": 0.2275476435010841, "hits_at_3": 0.35609950930046785, "hits_at_10": 0.5196850393700787, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.2323710322380066, "hits_at_1": 0.15069040283008103, "hits_at_3": 0.25188291680931185, "hits_at_10": 0.39909277644642244, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.2323710322380066}
+{"epoch": 71, "train_loss": 0.19438694967518783}
+{"epoch": 72, "train_loss": 0.19411735484003528}
+{"epoch": 73, "train_loss": 0.1938844407042632}
+{"epoch": 74, "train_loss": 0.1933002186159296}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 75, "train_loss": 0.19281398461457003, "validation": {"filtered_ranking": {"head": {"mrr": 0.14212308824062347, "hits_at_1": 0.07292023279698734, "hits_at_3": 0.1519456807029556, "hits_at_10": 0.27935638479972613, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.3276378810405731, "hits_at_1": 0.2304576058427479, "hits_at_3": 0.3628323633458861, "hits_at_10": 0.5214538400091293, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.2348804771900177, "hits_at_1": 0.15168891931986764, "hits_at_3": 0.2573890220244209, "hits_at_10": 0.4004051124044277, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.2348804771900177}
+{"epoch": 76, "train_loss": 0.19269159283093548}
+{"epoch": 77, "train_loss": 0.19292297623662086}
+{"epoch": 78, "train_loss": 0.1931686435180171}
+{"epoch": 79, "train_loss": 0.19268059716708227}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 80, "train_loss": 0.19226335066699418, "validation": {"filtered_ranking": {"head": {"mrr": 0.14245916903018951, "hits_at_1": 0.07468903343603789, "hits_at_3": 0.14869336985050782, "hits_at_10": 0.27872874586328883, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.3274017870426178, "hits_at_1": 0.2301723154170946, "hits_at_3": 0.3620906082391875, "hits_at_10": 0.5235079310738332, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23493047058582306, "hits_at_1": 0.15243067442656624, "hits_at_3": 0.25539198904484767, "hits_at_10": 0.401118338468561, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23493047058582306}
+{"epoch": 81, "train_loss": 0.19236230336160742}
+{"epoch": 82, "train_loss": 0.19213562855162314}
+{"epoch": 83, "train_loss": 0.1916001781814406}
+{"epoch": 84, "train_loss": 0.1913385702561003}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 85, "train_loss": 0.19111092665241772, "validation": {"filtered_ranking": {"head": {"mrr": 0.14262080192565918, "hits_at_1": 0.07543078854273651, "hits_at_3": 0.15086157708547301, "hits_at_10": 0.2760470158621477, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.33206403255462646, "hits_at_1": 0.23656282095172887, "hits_at_3": 0.36460116398493664, "hits_at_10": 0.5260184868195823, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23734243214130402, "hits_at_1": 0.15599680474723268, "hits_at_3": 0.25773137053520484, "hits_at_10": 0.401032751340865, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23734243214130402}
+{"epoch": 86, "train_loss": 0.1908923565271927}
+{"epoch": 87, "train_loss": 0.190656759854883}
+{"epoch": 88, "train_loss": 0.19067645809049938}
+{"epoch": 89, "train_loss": 0.19009771862331518}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 90, "train_loss": 0.19097938945782636, "validation": {"filtered_ranking": {"head": {"mrr": 0.14286638796329498, "hits_at_1": 0.07503138194682187, "hits_at_3": 0.1482369051694625, "hits_at_10": 0.2794134428848568, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.3314835727214813, "hits_at_1": 0.23639164669633686, "hits_at_3": 0.3651717448362433, "hits_at_10": 0.5216820723496519, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23717495799064636, "hits_at_1": 0.15571151432157937, "hits_at_3": 0.2567043250028529, "hits_at_10": 0.40054775761725436, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23717495799064636}
+{"epoch": 91, "train_loss": 0.19079689948931136}
+{"epoch": 92, "train_loss": 0.19010494319100216}
+{"epoch": 93, "train_loss": 0.19053896736597525}
+{"epoch": 94, "train_loss": 0.19035955826739345}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 95, "train_loss": 0.19000306722922794, "validation": {"filtered_ranking": {"head": {"mrr": 0.14313790202140808, "hits_at_1": 0.07548784662786717, "hits_at_3": 0.14852219559511584, "hits_at_10": 0.28055460458747006, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.33213913440704346, "hits_at_1": 0.23616341435581423, "hits_at_3": 0.3647723382403287, "hits_at_10": 0.5250484993723611, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.23763850331306458, "hits_at_1": 0.1558256304918407, "hits_at_3": 0.2566472669177222, "hits_at_10": 0.4028015519799156, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.23763850331306458}
+{"epoch": 96, "train_loss": 0.18950242838998343}
+{"epoch": 97, "train_loss": 0.1900087691091237}
+{"epoch": 98, "train_loss": 0.19005555750623948}
+{"epoch": 99, "train_loss": 0.18918922287131426}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 100, "train_loss": 0.18996490019872106, "validation": {"filtered_ranking": {"head": {"mrr": 0.14368848502635956, "hits_at_1": 0.07594431130891248, "hits_at_3": 0.14880748602076915, "hits_at_10": 0.28135341777929934, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.33493998646736145, "hits_at_1": 0.23941572520826201, "hits_at_3": 0.36910875271025906, "hits_at_10": 0.5249343832020997, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.2393142580986023, "hits_at_1": 0.15768001825858724, "hits_at_3": 0.2589581193655141, "hits_at_10": 0.40314390049069954, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.2393142580986023}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+Saved validation-only results to C:\Users\macko\egyetem\msc-onlab2\results\week11_fb15k237_t0_seed44_e100\result.json

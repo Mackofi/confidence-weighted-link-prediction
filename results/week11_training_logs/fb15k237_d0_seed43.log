@@ -1,0 +1,35 @@
+Using device: cuda
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 0, "validation": {"filtered_ranking": {"head": {"mrr": 0.0006472887471318245, "hits_at_1": 0.0, "hits_at_3": 0.00011411617026132602, "hits_at_10": 0.0005135227661759672, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.0005439334781840444, "hits_at_1": 0.0, "hits_at_3": 0.0, "hits_at_10": 0.00028529042565331506, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.0005956111126579344, "hits_at_1": 0.0, "hits_at_3": 5.705808513066301e-05, "hits_at_10": 0.0003994065959146411, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.0005956111126579344}
+{"epoch": 1, "train_loss": 1.3861005678295688}
+{"epoch": 2, "train_loss": 1.3847566945912537}
+{"epoch": 3, "train_loss": 1.368137951435009}
+{"epoch": 4, "train_loss": 1.2557509738677914}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 5, "train_loss": 1.0205377285245205, "validation": {"filtered_ranking": {"head": {"mrr": 0.07330730557441711, "hits_at_1": 0.03937007874015748, "hits_at_3": 0.07463197535090722, "hits_at_10": 0.1363688234622846, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2493857741355896, "hits_at_1": 0.18469702156795617, "hits_at_3": 0.27285176309483056, "hits_at_10": 0.3756704325002853, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.16134652495384216, "hits_at_1": 0.11203355015405683, "hits_at_3": 0.17374186922286888, "hits_at_10": 0.25601962798128497, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.16134652495384216}
+{"epoch": 6, "train_loss": 0.802555606670242}
+{"epoch": 7, "train_loss": 0.6523794754734793}
+{"epoch": 8, "train_loss": 0.5524424206734563}
+{"epoch": 9, "train_loss": 0.48292916197115987}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 10, "train_loss": 0.4316686820846328, "validation": {"filtered_ranking": {"head": {"mrr": 0.10437338799238205, "hits_at_1": 0.05266461257560196, "hits_at_3": 0.11006504621704896, "hits_at_10": 0.2058085130663015, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2777673304080963, "hits_at_1": 0.19411160561451557, "hits_at_3": 0.30446194225721784, "hits_at_10": 0.45013123359580054, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.19107036292552948, "hits_at_1": 0.12338810909505878, "hits_at_3": 0.2072634942371334, "hits_at_10": 0.327969873331051, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.19107036292552948}
+{"epoch": 11, "train_loss": 0.39441992411289634}
+{"epoch": 12, "train_loss": 0.3650375482763246}
+{"epoch": 13, "train_loss": 0.3409247197208188}
+{"epoch": 14, "train_loss": 0.32051163035048635}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 15, "train_loss": 0.30413034860574323, "validation": {"filtered_ranking": {"head": {"mrr": 0.10844913125038147, "hits_at_1": 0.053463425767431245, "hits_at_3": 0.11160561451557685, "hits_at_10": 0.21448134200616228, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2608872652053833, "hits_at_1": 0.1659819696450987, "hits_at_3": 0.2996120050211115, "hits_at_10": 0.4450530640191715, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.18466821312904358, "hits_at_1": 0.10972269770626497, "hits_at_3": 0.20560880976834417, "hits_at_10": 0.3297672030126669, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.18466821312904358}
+{"epoch": 16, "train_loss": 0.289809288540142}
+{"epoch": 17, "train_loss": 0.27809779828522574}
+{"epoch": 18, "train_loss": 0.26710592253909576}
+{"epoch": 19, "train_loss": 0.25921179686559853}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 20, "train_loss": 0.25113750353874187, "validation": {"filtered_ranking": {"head": {"mrr": 0.10925982892513275, "hits_at_1": 0.05249343832020997, "hits_at_3": 0.11229031153714482, "hits_at_10": 0.21642131690060482, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.24519672989845276, "hits_at_1": 0.15297272623530755, "hits_at_3": 0.2774164099052836, "hits_at_10": 0.43067442656624444, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.17722827196121216, "hits_at_1": 0.10273308227775876, "hits_at_3": 0.1948533607212142, "hits_at_10": 0.32354787173342464, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.17722827196121216}
+{"epoch": 21, "train_loss": 0.24424326964456633}
+{"epoch": 22, "train_loss": 0.23902044612802406}
+{"epoch": 23, "train_loss": 0.23306843413507664}
+{"epoch": 24, "train_loss": 0.2283387260569598}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+{"epoch": 25, "train_loss": 0.2239861364754344, "validation": {"filtered_ranking": {"head": {"mrr": 0.1097652018070221, "hits_at_1": 0.05169462512838069, "hits_at_3": 0.11428734451671801, "hits_at_10": 0.22149948647723383, "triples": 17526, "ranks": 17526}, "tail": {"mrr": 0.2380017787218094, "hits_at_1": 0.1482369051694625, "hits_at_3": 0.2659477347940203, "hits_at_10": 0.4218874814561223, "triples": 17526, "ranks": 17526}, "both": {"mrr": 0.17388348281383514, "hits_at_1": 0.0999657651489216, "hits_at_3": 0.19011753965536918, "hits_at_10": 0.3216934839666781, "triples": 17526, "ranks": 35052}}}, "selection_metric": 0.17388348281383514}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+Saved validation-only results to C:\Users\macko\egyetem\msc-onlab2\results\week11_fb15k237_d0_seed43_e100\result.json

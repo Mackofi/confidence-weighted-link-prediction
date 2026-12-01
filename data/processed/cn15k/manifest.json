@@ -1,0 +1,46 @@
+{
+  "dataset": "cn15k",
+  "deduplicated_before_oov": {
+    "test": 17077,
+    "train": 193274,
+    "validation": 15025
+  },
+  "has_confidence": true,
+  "input_rows": {
+    "test": 19293,
+    "train": 204984,
+    "validation": 16881
+  },
+  "input_unique_triples": {
+    "test": 19166,
+    "train": 193274,
+    "validation": 16795
+  },
+  "num_entities": 15000,
+  "num_relations": 36,
+  "prepared_triples": {
+    "test": 17077,
+    "train": 193274,
+    "validation_calibration": 7340,
+    "validation_select": 7685
+  },
+  "processed_sha256": {
+    "entities.tsv": "45b86fd0f171498143562ae45e7e05bea55ee0f3943baa68ec2dce116e3fe10e",
+    "relations.tsv": "294222e123b38a673ffe84f307e76aaa4e41401c2c8dce0d281bde587ccb62bd",
+    "test.tsv": "f39a89a9bebcf1574935f783827c5a7b8222e255126d5b349730561de23ca160",
+    "train.tsv": "05b1fb97398af9aab0ba1a1fb0fb68b3fb19b919ab848bbba938649877cd68f8",
+    "validation_calibration.tsv": "8f7b5470326b133816e6d05fb0271266e1406d2ce96e59fdf4db110d7ba0cac6",
+    "validation_select.tsv": "909cb5f262a45e5509d7bf417937feeac14e833eb5de0f4308896e1339ca1aa6"
+  },
+  "removed_for_train_coverage": {
+    "test": 0,
+    "validation": 0
+  },
+  "source_revision": "ab44271a7dfd7ada79962f0d1c34d9bd6a8d1e80",
+  "source_sha256": {
+    "test": "a8c5e6e757b442b4f60ffee590a952ec3596c68663280971276ed0098a430aa3",
+    "train": "7a25302bb228405cbfccfdc7d2d7d67a4221cd330d15fdaf35e34e52ca235839",
+    "validation": "a2852dea79f1c6272bc728cb45ba0166e0454e1f45b51c6cc41a5effb7b81fcd"
+  },
+  "validation_partition": "sha256(utf8('42\\t' + head + '\\t' + relation))[0] < 128"
+}

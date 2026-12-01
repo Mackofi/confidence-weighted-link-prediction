@@ -1,0 +1,28 @@
+.venv/
+.venv-rocm/
+__pycache__/
+*.py[cod]
+
+# The CN15K source repository has no license, so the datasets are not
+# redistributed. `python -m src.prepare_data --dataset all` rebuilds them from
+# pinned sources and refuses to continue if they differ from the published
+# manifest.json files.
+data/raw/
+data/processed/**/*.tsv
+
+# Third-party papers, the private work plan and the previous semester's project.
+sources/
+docs/
+msc-onlab1/
+research/
+
+# The report source/PDF contain personal data (Neptun code) and stay private;
+# the generated tables, figures and numbers are published.
+report/*
+!report/generated/
+
+# Only the checkpoints of the 27 locked runs (and the week-10 learning-rate
+# selection) are published; pilot checkpoints remain local.
+results/**/*.pt
+!results/week10_lr_select_*/checkpoint.pt
+!results/week11_*/checkpoint.pt

@@ -1,0 +1,282 @@
+{
+  "status": "validation_only_pilot",
+  "dataset": "cn15k",
+  "model": "transe",
+  "config": {
+    "model": "transe",
+    "device": "cuda",
+    "embedding_dim": 64,
+    "batch_size": 1024,
+    "negatives_per_positive": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 20,
+    "validation_interval": 5,
+    "patience": 3,
+    "seed": 42,
+    "threads": 4,
+    "weighting": "uniform",
+    "permutation_seed": null,
+    "objective": "classification"
+  },
+  "positive_weighting": {
+    "mode": "uniform",
+    "train_mean_confidence": null
+  },
+  "confidence_regression": null,
+  "data_manifest_sha256": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+  "train_triples": 193274,
+  "validation_triples": 7685,
+  "num_entities": 15000,
+  "num_relations": 36,
+  "best_epoch": 5,
+  "selection_metric_name": "distinct_confidence_ndcg_at_10",
+  "best_validation_metric": 0.019554322638675393,
+  "filtered_validation_ranking": {
+    "head": {
+      "mrr": 0.043629977852106094,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.05087833441769681,
+      "hits_at_10": 0.06623292127521145,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "tail": {
+      "mrr": 0.04303222522139549,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.04853610930383865,
+      "hits_at_10": 0.06389069616135329,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "both": {
+      "mrr": 0.04333110153675079,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.04970722186076773,
+      "hits_at_10": 0.06506180871828236,
+      "triples": 7685,
+      "ranks": 15370
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.03907599226977508,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.006375220361203724
+        }
+      },
+      "selection_metric": 0.006375220361203724
+    },
+    {
+      "epoch": 1,
+      "train_loss": 9.546471611662515
+    },
+    {
+      "epoch": 2,
+      "train_loss": 8.451721701298368
+    },
+    {
+      "epoch": 3,
+      "train_loss": 7.956268400450049
+    },
+    {
+      "epoch": 4,
+      "train_loss": 7.437190642660283
+    },
+    {
+      "epoch": 5,
+      "train_loss": 6.855460801799538,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.06397181308418937,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.019554322638675393
+        }
+      },
+      "selection_metric": 0.019554322638675393
+    },
+    {
+      "epoch": 6,
+      "train_loss": 6.198978085356384
+    },
+    {
+      "epoch": 7,
+      "train_loss": 5.489565757984877
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.772063484272028
+    },
+    {
+      "epoch": 9,
+      "train_loss": 4.0865333371391515
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.4579923530324477,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.07073231196213543,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.015158674663554375
+        }
+      },
+      "selection_metric": 0.015158674663554375
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.89901610910544
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.4201928412715548
+    },
+    {
+      "epoch": 13,
+      "train_loss": 2.025729094375222
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.7147312881694001
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.4835583941128276,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.06731150977517951,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.012895321233519651
+        }
+      },
+      "selection_metric": 0.012895321233519651
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.3207707945311202
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.211096800181497
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.1388345304424574
+    },
+    {
+      "epoch": 19,
+      "train_loss": 1.0875779985758574
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.0461203149670715,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.0740503027432457,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.01655007538489594
+        }
+      },
+      "selection_metric": 0.01655007538489594
+    }
+  ],
+  "elapsed_seconds": 31.354544399997394,
+  "peak_working_set_bytes": 1192468480,
+  "peak_gpu_allocated_bytes": 22726656,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "device": "cuda",
+    "device_backend": "rocm",
+    "device_name": "AMD Radeon RX 7700 XT",
+    "torch": "2.9.1+rocm7.2.1",
+    "hip": "7.2.53211-158bd99533",
+    "pykeen": "1.11.1",
+    "installed_packages": {
+      "Jinja2": "3.1.6",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "backports.zstd": "1.8.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "class-resolver": "0.8.2",
+      "click": "8.5.1",
+      "click-default-group": "1.2.4",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "dataclasses-json": "0.6.7",
+      "docdata": "0.0.5",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "marshmallow": "3.26.2",
+      "more-click": "0.1.3",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.29.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "optuna": "5.1.0",
+      "packaging": "26.3",
+      "pandas": "3.1.1",
+      "pillow": "13.0.0",
+      "pip": "24.0",
+      "pykeen": "1.11.1",
+      "pystow": "0.10.3",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "rocm": "7.2.1",
+      "rocm-sdk-core": "7.2.1",
+      "rocm-sdk-devel": "7.2.1",
+      "rocm-sdk-libraries-custom": "7.2.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "torch": "2.9.1+rocm7.2.1",
+      "torch-ppr": "0.0.8",
+      "torch_max_mem": "0.1.6",
+      "torchaudio": "2.9.1+rocm7.2.1",
+      "torchvision": "0.24.1+rocm7.2.1",
+      "tqdm": "4.70.1",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    },
+    "pid": 17856
+  },
+  "source_sha256": {
+    "train_distmult.py": "03ea13c041622f4157bb0f169aab8113edf6dff835420f19124335046b8977cb",
+    "model.py": "0b2053346cf08e9fb93be7876f3ba13937fc25dbe4ca018e52742c587ee5a124",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "initialization": {
+    "entities": "PyKEEN xavier_uniform",
+    "entity_constrainer": "L2 normalization",
+    "relations": "PyKEEN xavier_uniform_norm",
+    "pykeen_regularizer": null,
+    "global_bias": 0.0
+  },
+  "negative_sampling": "Uniform head/tail corruption with replacement; reject the original and training positives only.",
+  "source_snapshot_sha256": "aaaebf264f9c937e27a506ac822dd4db81cc8ff42de2b8aeee84d612c03f0f81",
+  "checkpoint_sha256": "77b16d2917957d98ab0d6b4f6dadd4049bd255b3458704e4462237d2475ee182"
+}

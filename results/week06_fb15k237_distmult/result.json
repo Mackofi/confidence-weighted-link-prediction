@@ -1,0 +1,214 @@
+{
+  "status": "validation_only_pilot",
+  "dataset": "fb15k237",
+  "model": "distmult",
+  "config": {
+    "model": "distmult",
+    "embedding_dim": 64,
+    "batch_size": 1024,
+    "negatives_per_positive": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 5,
+    "validation_interval": 5,
+    "patience": 3,
+    "seed": 42,
+    "threads": 4
+  },
+  "data_manifest_sha256": "f6852463505725f2b41a419151be1c809a4fc8bb33e335739927bb962746f875",
+  "train_triples": 272115,
+  "validation_triples": 17526,
+  "num_entities": 14505,
+  "num_relations": 237,
+  "best_epoch": 5,
+  "selection_metric_name": "filtered_validation_mrr",
+  "best_validation_metric": 0.15899191796779633,
+  "filtered_validation_ranking": {
+    "head": {
+      "mrr": 0.07343707233667374,
+      "hits_at_1": 0.040054775761725434,
+      "hits_at_3": 0.07446080109551523,
+      "hits_at_10": 0.13385826771653545,
+      "triples": 17526,
+      "ranks": 17526
+    },
+    "tail": {
+      "mrr": 0.2445467859506607,
+      "hits_at_1": 0.18247175624786033,
+      "hits_at_3": 0.2659477347940203,
+      "hits_at_10": 0.37076343717904825,
+      "triples": 17526,
+      "ranks": 17526
+    },
+    "both": {
+      "mrr": 0.15899191796779633,
+      "hits_at_1": 0.11126326600479287,
+      "hits_at_3": 0.17020426794476778,
+      "hits_at_10": 0.25231085244779183,
+      "triples": 17526,
+      "ranks": 35052
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.0005795241449959576,
+            "hits_at_1": 0.0,
+            "hits_at_3": 5.705808513066301e-05,
+            "hits_at_10": 0.0003994065959146411,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.0006576580926775932,
+            "hits_at_1": 0.0,
+            "hits_at_3": 0.00017117425539198904,
+            "hits_at_10": 0.0006846970215679561,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.000618591031525284,
+            "hits_at_1": 0.0,
+            "hits_at_3": 0.00011411617026132602,
+            "hits_at_10": 0.0005420518087412986,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.000618591031525284
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.3861944967419932
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3849433895578818
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3723503442030789
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.28263158230373
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0634233365201626,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.07343707233667374,
+            "hits_at_1": 0.040054775761725434,
+            "hits_at_3": 0.07446080109551523,
+            "hits_at_10": 0.13385826771653545,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.2445467859506607,
+            "hits_at_1": 0.18247175624786033,
+            "hits_at_3": 0.2659477347940203,
+            "hits_at_10": 0.37076343717904825,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.15899191796779633,
+            "hits_at_1": 0.11126326600479287,
+            "hits_at_3": 0.17020426794476778,
+            "hits_at_10": 0.25231085244779183,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.15899191796779633
+    }
+  ],
+  "elapsed_seconds": 99.12591259999954,
+  "peak_working_set_bytes": 647188480,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "device": "cpu",
+    "torch": "2.7.1+cpu",
+    "pykeen": "1.11.1",
+    "installed_packages": {
+      "Jinja2": "3.1.6",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "backports.zstd": "1.8.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "class-resolver": "0.8.2",
+      "click": "8.5.1",
+      "click-default-group": "1.2.4",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "dataclasses-json": "0.6.7",
+      "docdata": "0.0.5",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "marshmallow": "3.26.2",
+      "more-click": "0.1.3",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.29.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "optuna": "5.1.0",
+      "packaging": "26.3",
+      "pandas": "3.1.1",
+      "pip": "24.0",
+      "pykeen": "1.11.1",
+      "pystow": "0.10.3",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "torch": "2.7.1",
+      "torch-ppr": "0.0.8",
+      "torch_max_mem": "0.1.6",
+      "tqdm": "4.70.1",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    },
+    "pid": 316
+  },
+  "source_sha256": {
+    "train_distmult.py": "d047e065dd1df790b4c60f4a433df90a400387ceb4827683b2800fb9cf8e610a",
+    "model.py": "f8cf4ae67357ed28f47b5c08e78a8dbc9c16f9271013b287b73317c9c9a4cdf0",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "initialization": {
+    "entities": "PyKEEN xavier_uniform",
+    "entity_constrainer": null,
+    "relations": "PyKEEN xavier_normal_norm",
+    "pykeen_regularizer": null,
+    "global_bias": 0.0
+  },
+  "negative_sampling": "Uniform head/tail corruption with replacement; reject the original and training positives only.",
+  "checkpoint_sha256": "5ec39ab2376379fab54a2edfee1395986d24ffb394f86783689c5f666c7e39e7"
+}

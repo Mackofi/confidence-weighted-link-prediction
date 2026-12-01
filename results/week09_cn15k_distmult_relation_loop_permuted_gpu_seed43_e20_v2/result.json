@@ -1,0 +1,292 @@
+{
+  "status": "validation_only_pilot",
+  "dataset": "cn15k",
+  "model": "distmult",
+  "config": {
+    "model": "distmult",
+    "device": "cuda",
+    "embedding_dim": 64,
+    "batch_size": 1024,
+    "negatives_per_positive": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 20,
+    "validation_interval": 5,
+    "patience": 3,
+    "seed": 43,
+    "threads": 4,
+    "weighting": "relation_loop_permuted",
+    "permutation_seed": null,
+    "objective": "classification"
+  },
+  "positive_weighting": {
+    "mode": "relation_loop_permuted",
+    "train_mean_confidence": 0.6251687998202792,
+    "min_weight": 0.15995679795742035,
+    "max_weight": 1.5995680093765259,
+    "permutation": {
+      "seed": 300043,
+      "source_indices_sha256": "af53111d2d8b497f668dd140f360d93930e4036d2af7b12f0d2d14ae83db43ce",
+      "moved_indices": 193218,
+      "changed_confidences": 125751,
+      "changed_weights": 125751,
+      "grouping": "relation_and_self_loop"
+    }
+  },
+  "confidence_regression": null,
+  "data_manifest_sha256": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+  "train_triples": 193274,
+  "validation_triples": 7685,
+  "num_entities": 15000,
+  "num_relations": 36,
+  "best_epoch": 15,
+  "selection_metric_name": "distinct_confidence_ndcg_at_10",
+  "best_validation_metric": 0.06616937872298767,
+  "filtered_validation_ranking": {
+    "head": {
+      "mrr": 0.05378304794430733,
+      "hits_at_1": 0.022381262199089133,
+      "hits_at_3": 0.05309043591411841,
+      "hits_at_10": 0.11268705270006506,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "tail": {
+      "mrr": 0.06862296164035797,
+      "hits_at_1": 0.032270657124268055,
+      "hits_at_3": 0.06961613532856213,
+      "hits_at_10": 0.13897202342225115,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "both": {
+      "mrr": 0.0612030029296875,
+      "hits_at_1": 0.027325959661678594,
+      "hits_at_3": 0.06135328562134027,
+      "hits_at_10": 0.1258295380611581,
+      "triples": 7685,
+      "ranks": 15370
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.00022149081257829894,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.0011659867609601362
+        }
+      },
+      "selection_metric": 0.0011659867609601362
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.3856366902973132
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.384189361649458
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3833681349858595
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.3814881388213456
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.3720471207229603,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.01935124890381355,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.01797473868131068
+        }
+      },
+      "selection_metric": 0.01797473868131068
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.3214500921703682
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.2219592651559548
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.121343240275866
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.0199309552519034
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9209872712073706,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.06745221059220587,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.05914424295055275
+        }
+      },
+      "selection_metric": 0.05914424295055275
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8322666372471225
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7561145644203865
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6920874785603253
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6365260740435562
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.5886773603343447,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.10172597275789554,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.06616937872298767
+        }
+      },
+      "selection_metric": 0.06616937872298767
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.5477220966775315
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.5103335229243506
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.4793355740528992
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.45219275075594373
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.42758309535968775,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.11701702331280506,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.06579248116126489
+        }
+      },
+      "selection_metric": 0.06579248116126489
+    }
+  ],
+  "elapsed_seconds": 63.97458199999528,
+  "peak_working_set_bytes": 1157578752,
+  "peak_gpu_allocated_bytes": 23513088,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "device": "cuda",
+    "device_backend": "rocm",
+    "device_name": "AMD Radeon RX 7700 XT",
+    "torch": "2.9.1+rocm7.2.1",
+    "hip": "7.2.53211-158bd99533",
+    "pykeen": "1.11.1",
+    "installed_packages": {
+      "Jinja2": "3.1.6",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "backports.zstd": "1.8.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "class-resolver": "0.8.2",
+      "click": "8.5.1",
+      "click-default-group": "1.2.4",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "dataclasses-json": "0.6.7",
+      "docdata": "0.0.5",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "marshmallow": "3.26.2",
+      "more-click": "0.1.3",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.29.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "optuna": "5.1.0",
+      "packaging": "26.3",
+      "pandas": "3.1.1",
+      "pillow": "13.0.0",
+      "pip": "24.0",
+      "pykeen": "1.11.1",
+      "pystow": "0.10.3",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "rocm": "7.2.1",
+      "rocm-sdk-core": "7.2.1",
+      "rocm-sdk-devel": "7.2.1",
+      "rocm-sdk-libraries-custom": "7.2.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "torch": "2.9.1+rocm7.2.1",
+      "torch-ppr": "0.0.8",
+      "torch_max_mem": "0.1.6",
+      "torchaudio": "2.9.1+rocm7.2.1",
+      "torchvision": "0.24.1+rocm7.2.1",
+      "tqdm": "4.70.1",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    },
+    "pid": 22440
+  },
+  "source_sha256": {
+    "train_distmult.py": "03ea13c041622f4157bb0f169aab8113edf6dff835420f19124335046b8977cb",
+    "model.py": "0b2053346cf08e9fb93be7876f3ba13937fc25dbe4ca018e52742c587ee5a124",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "initialization": {
+    "entities": "PyKEEN xavier_uniform",
+    "entity_constrainer": null,
+    "relations": "PyKEEN xavier_normal_norm",
+    "pykeen_regularizer": null,
+    "global_bias": 0.0
+  },
+  "negative_sampling": "Uniform head/tail corruption with replacement; reject the original and training positives only.",
+  "source_snapshot_sha256": "bf068e8b2980999ecee6928cc8e57a5e201b03d64222e8adacaab1a2013454e4",
+  "checkpoint_sha256": "8f3a8090d6ed07597c59c1e09a839782ba33d1ace14f85b581c642842bec527e"
+}

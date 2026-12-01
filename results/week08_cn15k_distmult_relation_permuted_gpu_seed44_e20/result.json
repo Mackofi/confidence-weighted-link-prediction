@@ -1,0 +1,289 @@
+{
+  "status": "validation_only_pilot",
+  "dataset": "cn15k",
+  "model": "distmult",
+  "config": {
+    "model": "distmult",
+    "device": "cuda",
+    "embedding_dim": 64,
+    "batch_size": 1024,
+    "negatives_per_positive": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 20,
+    "validation_interval": 5,
+    "patience": 3,
+    "seed": 44,
+    "threads": 4,
+    "weighting": "relation_permuted",
+    "permutation_seed": null
+  },
+  "positive_weighting": {
+    "mode": "relation_permuted",
+    "train_mean_confidence": 0.6251687998202792,
+    "min_weight": 0.15995679795742035,
+    "max_weight": 1.5995680093765259,
+    "permutation": {
+      "seed": 300044,
+      "source_indices_sha256": "00d082567f91b53a4f6813f793ec010fe2a74b1863cef6f3e27e041fde7fe0be",
+      "moved_indices": 193240,
+      "changed_confidences": 131315,
+      "changed_weights": 131315
+    }
+  },
+  "data_manifest_sha256": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+  "train_triples": 193274,
+  "validation_triples": 7685,
+  "num_entities": 15000,
+  "num_relations": 36,
+  "best_epoch": 15,
+  "selection_metric_name": "distinct_confidence_ndcg_at_10",
+  "best_validation_metric": 0.07126747873842539,
+  "filtered_validation_ranking": {
+    "head": {
+      "mrr": 0.05608097091317177,
+      "hits_at_1": 0.025113858165256995,
+      "hits_at_3": 0.05465191932335719,
+      "hits_at_10": 0.11763175016265452,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "tail": {
+      "mrr": 0.06945642083883286,
+      "hits_at_1": 0.031750162654521796,
+      "hits_at_3": 0.0737800910865322,
+      "hits_at_10": 0.1410540013012362,
+      "triples": 7685,
+      "ranks": 7685
+    },
+    "both": {
+      "mrr": 0.06276869773864746,
+      "hits_at_1": 0.028432010409889394,
+      "hits_at_3": 0.06421600520494469,
+      "hits_at_10": 0.12934287573194536,
+      "triples": 7685,
+      "ranks": 15370
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.00040282913584251096,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.000898526835881163
+        }
+      },
+      "selection_metric": 0.000898526835881163
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.3856786944553665
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3838938974513344
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3829440624815519
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.3801454960197694
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.362252182524169,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.019887629174895394,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.022343839139458904
+        }
+      },
+      "selection_metric": 0.022343839139458904
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.2902371566017352
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.1918099036949432
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.0982313322512947
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.0035982727529529
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9108350774954848,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.06736450896854144,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.06416182460605264
+        }
+      },
+      "selection_metric": 0.06416182460605264
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.8252758411006824
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7504365841130287
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.6847336966842877
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6271954152306694
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.5790568660761861,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.10311357460168406,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.07126747873842539
+        }
+      },
+      "selection_metric": 0.07126747873842539
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.5377390778432211
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.500963637046171
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.46910210430393273
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.44107205154919543
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.4164672668239221,
+      "validation": {
+        "confidence_ranking": {
+          "all_queries": 5108,
+          "all_ndcg_at_10": 0.1171059196674096,
+          "distinct_confidence_queries": 783,
+          "distinct_confidence_ndcg_at_10": 0.06811154277775393
+        }
+      },
+      "selection_metric": 0.06811154277775393
+    }
+  ],
+  "elapsed_seconds": 61.18861879999895,
+  "peak_working_set_bytes": 1153359872,
+  "peak_gpu_allocated_bytes": 23513088,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "device": "cuda",
+    "device_backend": "rocm",
+    "device_name": "AMD Radeon RX 7700 XT",
+    "torch": "2.9.1+rocm7.2.1",
+    "hip": "7.2.53211-158bd99533",
+    "pykeen": "1.11.1",
+    "installed_packages": {
+      "Jinja2": "3.1.6",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "backports.zstd": "1.8.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "class-resolver": "0.8.2",
+      "click": "8.5.1",
+      "click-default-group": "1.2.4",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "dataclasses-json": "0.6.7",
+      "docdata": "0.0.5",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "marshmallow": "3.26.2",
+      "more-click": "0.1.3",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.29.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "optuna": "5.1.0",
+      "packaging": "26.3",
+      "pandas": "3.1.1",
+      "pillow": "13.0.0",
+      "pip": "24.0",
+      "pykeen": "1.11.1",
+      "pystow": "0.10.3",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "rocm": "7.2.1",
+      "rocm-sdk-core": "7.2.1",
+      "rocm-sdk-devel": "7.2.1",
+      "rocm-sdk-libraries-custom": "7.2.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "torch": "2.9.1+rocm7.2.1",
+      "torch-ppr": "0.0.8",
+      "torch_max_mem": "0.1.6",
+      "torchaudio": "2.9.1+rocm7.2.1",
+      "torchvision": "0.24.1+rocm7.2.1",
+      "tqdm": "4.70.1",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    },
+    "pid": 18108
+  },
+  "source_sha256": {
+    "train_distmult.py": "6705973e1d84e11e9989f0c94436fb2fc204108078ce0c39df107d5fd0e9d415",
+    "model.py": "c9cfc44d079702ad5a297bea55fb57521819de27e39ee57850e6e940ca1ca192",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "initialization": {
+    "entities": "PyKEEN xavier_uniform",
+    "entity_constrainer": null,
+    "relations": "PyKEEN xavier_normal_norm",
+    "pykeen_regularizer": null,
+    "global_bias": 0.0
+  },
+  "negative_sampling": "Uniform head/tail corruption with replacement; reject the original and training positives only.",
+  "source_snapshot_sha256": "a08dc097e2632eab68fa36cff5ef1e1c20f5aacde41310ade90be62de7da058b",
+  "checkpoint_sha256": "beb67d04292d6790afeeefa5d43f7da524cd7ca387025c8d1ef35cddce4414de"
+}

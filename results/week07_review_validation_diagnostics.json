@@ -1,0 +1,233 @@
+{
+  "status": "exploratory_validation_selection_only",
+  "data_manifest_sha256": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+  "historical_source_archive_sha256": "a9be89ef0ff7518de0efe9086b07ef06ed08cb3129b3783b53750bbf6f1a7692",
+  "diagnostic_source_sha256": "41e31b4ba0ca7654c36ed4b1b9ceb97a9ce739e4233b5abb22016fa9ea2c4ded",
+  "evaluation_source_sha256": {
+    "model.py": "c9cfc44d079702ad5a297bea55fb57521819de27e39ee57850e6e940ca1ca192",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "environment": {
+    "torch": "2.9.1+rocm7.2.1",
+    "pykeen": "1.11.1",
+    "device": "cpu",
+    "threads": 4
+  },
+  "runs": {
+    "uniform": {
+      "result_sha256": "1d950078522332a6f5c1a0cf625d438fccb12cb7fb7a341c7db37cdc399edd78",
+      "checkpoint_sha256": "e48b77dc0bf7f47e81aa3cae9f4b4dc8b72913ddd95d73b93eec1ea0798d00e2",
+      "best_epoch": 20,
+      "confidence_ranking": {
+        "all_queries": 5108,
+        "all_ndcg_at_10": 0.11169475070196601,
+        "distinct_confidence_queries": 783,
+        "distinct_confidence_ndcg_at_10": 0.07383103029682048
+      },
+      "filtered_validation_ranking": {
+        "head": {
+          "mrr": 0.061555758118629456,
+          "hits_at_1": 0.026805465191932335,
+          "hits_at_3": 0.06284970722186077,
+          "hits_at_10": 0.13051398828887442
+        },
+        "tail": {
+          "mrr": 0.07437153905630112,
+          "hits_at_1": 0.03422251138581653,
+          "hits_at_3": 0.07924528301886792,
+          "hits_at_10": 0.15003253090435914
+        },
+        "both": {
+          "mrr": 0.06796365231275558,
+          "hits_at_1": 0.03051398828887443,
+          "hits_at_3": 0.07104749512036435,
+          "hits_at_10": 0.1402732595966168
+        }
+      }
+    },
+    "confidence": {
+      "result_sha256": "9c26b60a21620470591ce82d8c4dec70ca58f7538985d3031175a5c4c6de7953",
+      "checkpoint_sha256": "ce0b7648d757e54bfd6afe70b12336e3adf51512ba6ced02513afb5ffdaab8e9",
+      "best_epoch": 15,
+      "confidence_ranking": {
+        "all_queries": 5108,
+        "all_ndcg_at_10": 0.10893075615181938,
+        "distinct_confidence_queries": 783,
+        "distinct_confidence_ndcg_at_10": 0.07538822889083618
+      },
+      "filtered_validation_ranking": {
+        "head": {
+          "mrr": 0.05899207666516304,
+          "hits_at_1": 0.025113858165256995,
+          "hits_at_3": 0.058945998698763824,
+          "hits_at_10": 0.12569941444372154
+        },
+        "tail": {
+          "mrr": 0.07247870415449142,
+          "hits_at_1": 0.03214053350683149,
+          "hits_at_3": 0.0745608327911516,
+          "hits_at_10": 0.15081327260897853
+        },
+        "both": {
+          "mrr": 0.06573538482189178,
+          "hits_at_1": 0.028627195836044242,
+          "hits_at_3": 0.0667534157449577,
+          "hits_at_10": 0.13825634352635002
+        }
+      }
+    }
+  },
+  "paired_distinct_query_bootstrap": {
+    "queries": 783,
+    "mean_d1_minus_d0": 0.0015571985940157095,
+    "positive": 115,
+    "negative": 105,
+    "unchanged": 563,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 70042,
+    "percentile_95_interval": [
+      -0.004795252174877579,
+      0.007834271028827987
+    ]
+  },
+  "edge_strata": {
+    "self_loop": {
+      "uniform": {
+        "triples": 204,
+        "head": {
+          "mrr": 0.5148319014356302,
+          "hits_at_1": 0.37745098039215685,
+          "hits_at_3": 0.5882352941176471,
+          "hits_at_10": 0.8431372549019608
+        },
+        "tail": {
+          "mrr": 0.5155697045496475,
+          "hits_at_1": 0.37745098039215685,
+          "hits_at_3": 0.5931372549019608,
+          "hits_at_10": 0.8431372549019608
+        },
+        "both": {
+          "mrr": 0.5152008029926388,
+          "hits_at_1": 0.37745098039215685,
+          "hits_at_3": 0.5906862745098039,
+          "hits_at_10": 0.8431372549019608
+        }
+      },
+      "confidence": {
+        "triples": 204,
+        "head": {
+          "mrr": 0.36760267543580694,
+          "hits_at_1": 0.25980392156862747,
+          "hits_at_3": 0.3627450980392157,
+          "hits_at_10": 0.6519607843137255
+        },
+        "tail": {
+          "mrr": 0.3711629975521487,
+          "hits_at_1": 0.2647058823529412,
+          "hits_at_3": 0.36764705882352944,
+          "hits_at_10": 0.6519607843137255
+        },
+        "both": {
+          "mrr": 0.3693828364939778,
+          "hits_at_1": 0.2622549019607843,
+          "hits_at_3": 0.36519607843137253,
+          "hits_at_10": 0.6519607843137255
+        }
+      }
+    },
+    "reverse_in_train": {
+      "uniform": {
+        "triples": 799,
+        "head": {
+          "mrr": 0.17109848625086876,
+          "hits_at_1": 0.07634543178973717,
+          "hits_at_3": 0.19148936170212766,
+          "hits_at_10": 0.36545682102628285
+        },
+        "tail": {
+          "mrr": 0.1526691362131253,
+          "hits_at_1": 0.05506883604505632,
+          "hits_at_3": 0.17647058823529413,
+          "hits_at_10": 0.3354192740926158
+        },
+        "both": {
+          "mrr": 0.16188381123199705,
+          "hits_at_1": 0.06570713391739674,
+          "hits_at_3": 0.18397997496871088,
+          "hits_at_10": 0.3504380475594493
+        }
+      },
+      "confidence": {
+        "triples": 799,
+        "head": {
+          "mrr": 0.18332891102867116,
+          "hits_at_1": 0.08260325406758448,
+          "hits_at_3": 0.20275344180225283,
+          "hits_at_10": 0.3992490613266583
+        },
+        "tail": {
+          "mrr": 0.15916339137006147,
+          "hits_at_1": 0.058823529411764705,
+          "hits_at_3": 0.19148936170212766,
+          "hits_at_10": 0.3504380475594493
+        },
+        "both": {
+          "mrr": 0.17124615119936631,
+          "hits_at_1": 0.0707133917396746,
+          "hits_at_3": 0.19712140175219023,
+          "hits_at_10": 0.37484355444305384
+        }
+      }
+    },
+    "other_non_self_loop": {
+      "uniform": {
+        "triples": 6682,
+        "head": {
+          "mrr": 0.03461876734077182,
+          "hits_at_1": 0.010176593834181383,
+          "hits_at_3": 0.031427716252618976,
+          "hits_at_10": 0.08066447171505538
+        },
+        "tail": {
+          "mrr": 0.05153942791018915,
+          "hits_at_1": 0.021251122418437594,
+          "hits_at_3": 0.05193055971266088,
+          "hits_at_10": 0.10670457946722538
+        },
+        "both": {
+          "mrr": 0.04307909762548049,
+          "hits_at_1": 0.015713858126309488,
+          "hits_at_3": 0.041679137982639926,
+          "hits_at_10": 0.09368452559114038
+        }
+      },
+      "confidence": {
+        "triples": 6682,
+        "head": {
+          "mrr": 0.03470268519623702,
+          "hits_at_1": 0.011074528584256211,
+          "hits_at_3": 0.032475306794372945,
+          "hits_at_10": 0.07692307692307693
+        },
+        "tail": {
+          "mrr": 0.052994617046658234,
+          "hits_at_1": 0.021849745585154144,
+          "hits_at_3": 0.0516312481293026,
+          "hits_at_10": 0.11164322059263694
+        },
+        "both": {
+          "mrr": 0.043848651121447625,
+          "hits_at_1": 0.01646213708470518,
+          "hits_at_3": 0.042053277461837776,
+          "hits_at_10": 0.09428314875785693
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Validation was also used for checkpoint selection; bootstrap conditions on selected checkpoints.",
+    "Graph queries may be dependent; the query bootstrap does not prove a test-set effect.",
+    "Reverse-edge strata are exploratory and use train plus all validation-selection positives for filtering."
+  ]
+}

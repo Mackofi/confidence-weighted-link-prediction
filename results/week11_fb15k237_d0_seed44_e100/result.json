@@ -1,0 +1,431 @@
+{
+  "status": "validation_only_pilot",
+  "dataset": "fb15k237",
+  "model": "distmult",
+  "config": {
+    "model": "distmult",
+    "device": "cuda",
+    "embedding_dim": 64,
+    "batch_size": 1024,
+    "negatives_per_positive": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 100,
+    "validation_interval": 5,
+    "patience": 3,
+    "seed": 44,
+    "threads": 4,
+    "weighting": "uniform",
+    "permutation_seed": null,
+    "objective": "classification"
+  },
+  "positive_weighting": {
+    "mode": "uniform",
+    "train_mean_confidence": null
+  },
+  "confidence_regression": null,
+  "data_manifest_sha256": "f6852463505725f2b41a419151be1c809a4fc8bb33e335739927bb962746f875",
+  "train_triples": 272115,
+  "validation_triples": 17526,
+  "num_entities": 14505,
+  "num_relations": 237,
+  "best_epoch": 10,
+  "selection_metric_name": "filtered_validation_mrr",
+  "best_validation_metric": 0.18637703359127045,
+  "filtered_validation_ranking": {
+    "head": {
+      "mrr": 0.09832444787025452,
+      "hits_at_1": 0.043649435124957205,
+      "hits_at_3": 0.10418806344859066,
+      "hits_at_10": 0.20683555859865344,
+      "triples": 17526,
+      "ranks": 17526
+    },
+    "tail": {
+      "mrr": 0.2744296193122864,
+      "hits_at_1": 0.19063106242154512,
+      "hits_at_3": 0.30155197991555405,
+      "hits_at_10": 0.4464795161474381,
+      "triples": 17526,
+      "ranks": 17526
+    },
+    "both": {
+      "mrr": 0.18637703359127045,
+      "hits_at_1": 0.11714024877325117,
+      "hits_at_3": 0.20287002168207235,
+      "hits_at_10": 0.32665753737304576,
+      "triples": 17526,
+      "ranks": 35052
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.0009931543609127402,
+            "hits_at_1": 0.00028529042565331506,
+            "hits_at_3": 0.0004564646810453041,
+            "hits_at_10": 0.0011411617026132602,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.0007257481920532882,
+            "hits_at_1": 5.705808513066301e-05,
+            "hits_at_3": 0.00017117425539198904,
+            "hits_at_10": 0.0009129293620906082,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.0008594513055868447,
+            "hits_at_1": 0.00017117425539198904,
+            "hits_at_3": 0.0003138194682186466,
+            "hits_at_10": 0.0010270455323519343,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.0008594513055868447
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.3860886539739217
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3850216530650443
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.37491824395877
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2675942852078161
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.022600798020453,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.0696280226111412,
+            "hits_at_1": 0.0322378180988246,
+            "hits_at_3": 0.07400433641446993,
+            "hits_at_10": 0.13739586899463654,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.2389250546693802,
+            "hits_at_1": 0.1679790026246719,
+            "hits_at_3": 0.2682871162843775,
+            "hits_at_10": 0.37989273079995434,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.1542765200138092,
+            "hits_at_1": 0.10010841036174827,
+            "hits_at_3": 0.1711457263494237,
+            "hits_at_10": 0.2586442998972954,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.1542765200138092
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7910607900578852
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6386076661057652
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5397659458808818
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4720797709246563
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.42477947073149874,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.09832444787025452,
+            "hits_at_1": 0.043649435124957205,
+            "hits_at_3": 0.10418806344859066,
+            "hits_at_10": 0.20683555859865344,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.2744296193122864,
+            "hits_at_1": 0.19063106242154512,
+            "hits_at_3": 0.30155197991555405,
+            "hits_at_10": 0.4464795161474381,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.18637703359127045,
+            "hits_at_1": 0.11714024877325117,
+            "hits_at_3": 0.20287002168207235,
+            "hits_at_10": 0.32665753737304576,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.18637703359127045
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.38833118256797466
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3603058586968649
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.3377353888553924
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.3181923338257815
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.3029371466136015,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.1012321263551712,
+            "hits_at_1": 0.04387766746547986,
+            "hits_at_3": 0.10515805089581194,
+            "hits_at_10": 0.21596485221955952,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.26784178614616394,
+            "hits_at_1": 0.1788200387994979,
+            "hits_at_3": 0.29966906310624214,
+            "hits_at_10": 0.44653657423256876,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.18453696370124817,
+            "hits_at_1": 0.11134885313248888,
+            "hits_at_3": 0.20241355700102703,
+            "hits_at_10": 0.33125071322606414,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.18453696370124817
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.28980198771162885
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2782243700845632
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.268909425265015
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.2598025179239179
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.25250524936986135,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.09951304644346237,
+            "hits_at_1": 0.04170946023051467,
+            "hits_at_3": 0.09985164897866028,
+            "hits_at_10": 0.218931872646354,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.25768083333969116,
+            "hits_at_1": 0.1676937121990186,
+            "hits_at_3": 0.2906538856555974,
+            "hits_at_10": 0.4367225835900947,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.17859692871570587,
+            "hits_at_1": 0.10470158621476663,
+            "hits_at_3": 0.19525276731712884,
+            "hits_at_10": 0.32782722811822435,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.17859692871570587
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.24551655520739726
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.23938075408437795
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.23399748601400105
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.22834708900699222
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.22434755146625016,
+      "validation": {
+        "filtered_ranking": {
+          "head": {
+            "mrr": 0.09843859821557999,
+            "hits_at_1": 0.038285975122674884,
+            "hits_at_3": 0.09939518429761497,
+            "hits_at_10": 0.2273764692456921,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "tail": {
+            "mrr": 0.2476949393749237,
+            "hits_at_1": 0.15685267602419262,
+            "hits_at_3": 0.27912815245920347,
+            "hits_at_10": 0.432272052949903,
+            "triples": 17526,
+            "ranks": 17526
+          },
+          "both": {
+            "mrr": 0.17306675016880035,
+            "hits_at_1": 0.09756932557343376,
+            "hits_at_3": 0.18926166837840921,
+            "hits_at_10": 0.32982426109779756,
+            "triples": 17526,
+            "ranks": 35052
+          }
+        }
+      },
+      "selection_metric": 0.17306675016880035
+    }
+  ],
+  "elapsed_seconds": 143.42760980000457,
+  "peak_working_set_bytes": 1341042688,
+  "peak_gpu_allocated_bytes": 23171072,
+  "environment": {
+    "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "device": "cuda",
+    "device_backend": "rocm",
+    "device_name": "AMD Radeon RX 7700 XT",
+    "torch": "2.9.1+rocm7.2.1",
+    "hip": "7.2.53211-158bd99533",
+    "pykeen": "1.11.1",
+    "installed_packages": {
+      "Jinja2": "3.1.6",
+      "Mako": "1.4.3",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "backports.zstd": "1.8.0",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "class-resolver": "0.8.2",
+      "click": "8.5.1",
+      "click-default-group": "1.2.4",
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "colorlog": "6.12.0",
+      "dataclasses-json": "0.6.7",
+      "docdata": "0.0.5",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "marshmallow": "3.26.2",
+      "more-click": "0.1.3",
+      "more-itertools": "11.2.1",
+      "mpmath": "1.3.0",
+      "mypy_extensions": "1.2.0",
+      "narwhals": "2.29.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "optuna": "5.1.0",
+      "packaging": "26.3",
+      "pandas": "3.1.1",
+      "pillow": "13.0.0",
+      "pip": "24.0",
+      "pykeen": "1.11.1",
+      "pystow": "0.10.3",
+      "python-dateutil": "4.0.0",
+      "requests": "2.34.2",
+      "rocm": "7.2.1",
+      "rocm-sdk-core": "7.2.1",
+      "rocm-sdk-devel": "7.2.1",
+      "rocm-sdk-libraries-custom": "7.2.1",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "torch": "2.9.1+rocm7.2.1",
+      "torch-ppr": "0.0.8",
+      "torch_max_mem": "0.1.6",
+      "torchaudio": "2.9.1+rocm7.2.1",
+      "torchvision": "0.24.1+rocm7.2.1",
+      "tqdm": "4.70.1",
+      "typing-inspect": "0.9.0",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0"
+    },
+    "pid": 3524
+  },
+  "source_sha256": {
+    "train_distmult.py": "03ea13c041622f4157bb0f169aab8113edf6dff835420f19124335046b8977cb",
+    "model.py": "0b2053346cf08e9fb93be7876f3ba13937fc25dbe4ca018e52742c587ee5a124",
+    "metrics.py": "5e62c89b6cd8ff410d064697e1c12c034e66a63dbac0891434746f5cc794cc13",
+    "processed.py": "fd732a7eca04a82879542e560dce3a55322050fca6d8ad84c8a0c7bc37918f32"
+  },
+  "initialization": {
+    "entities": "PyKEEN xavier_uniform",
+    "entity_constrainer": null,
+    "relations": "PyKEEN xavier_normal_norm",
+    "pykeen_regularizer": null,
+    "global_bias": 0.0
+  },
+  "negative_sampling": "Uniform head/tail corruption with replacement; reject the original and training positives only.",
+  "source_snapshot_sha256": "9f07387e91c1df30921f222afed759bccad78b6a9368b747ed839e6949fbb1d6",
+  "checkpoint_sha256": "b86715d9bb2800da53e05e0612293ec9e129cb3aa6911e97dc6ce0ff5294769f"
+}

@@ -1,0 +1,24 @@
+Using device: cuda
+{"epoch": 0, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.00032167011203786957, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.0}}, "selection_metric": 0.0}
+{"epoch": 1, "train_loss": 0.30427050079628754}
+{"epoch": 2, "train_loss": 0.2804107171887402}
+{"epoch": 3, "train_loss": 0.26593898856115716}
+{"epoch": 4, "train_loss": 0.2577278001757686}
+{"epoch": 5, "train_loss": 0.253379034466766, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.005769164367043437, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.009393793590738097}}, "selection_metric": 0.009393793590738097}
+{"epoch": 6, "train_loss": 0.25123871997918884}
+{"epoch": 7, "train_loss": 0.2502655983674331}
+{"epoch": 8, "train_loss": 0.24986078211731427}
+{"epoch": 9, "train_loss": 0.24970957565979549}
+{"epoch": 10, "train_loss": 0.24965888773267375, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.003944793137445607, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.00784156422108612}}, "selection_metric": 0.00784156422108612}
+{"epoch": 11, "train_loss": 0.24964393456105047}
+{"epoch": 12, "train_loss": 0.24964018268961052}
+{"epoch": 13, "train_loss": 0.24963936666164235}
+{"epoch": 14, "train_loss": 0.24963928421113066}
+{"epoch": 15, "train_loss": 0.24963924863597103, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.00032439069963780383, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.0004027908154566432}}, "selection_metric": 0.0004027908154566432}
+{"epoch": 16, "train_loss": 0.24963935375255564}
+{"epoch": 17, "train_loss": 0.2496393747144404}
+{"epoch": 18, "train_loss": 0.24963937371709247}
+{"epoch": 19, "train_loss": 0.24963931631068392}
+{"epoch": 20, "train_loss": 0.24963945924846553, "validation": {"confidence_ranking": {"all_queries": 5108, "all_ndcg_at_10": 0.00032439069963780383, "distinct_confidence_queries": 783, "distinct_confidence_ndcg_at_10": 0.0004027908154566432}}, "selection_metric": 0.0004027908154566432}
+Encountered tensors on device_types={'cpu'} while only ['cuda'] are considered safe for automatic memory utilization maximization. This may lead to undocumented crashes (but can be safe, too).
+Saved validation-only results to C:\Users\macko\egyetem\msc-onlab2\results\week11_cn15k_d3_seed42_e100\result.json

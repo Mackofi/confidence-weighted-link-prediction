@@ -1,0 +1,50 @@
+{
+  "dataset": "cn15k",
+  "data_manifest_sha256": "8fd130617fc2f68e9a2645e66f6ff6f564f3091798c1895bfffd2964d52177bb",
+  "historical_checkpoint_sha256": "67a6fe2649c937538c7a5a165beb3a3de60e06e454e00407122c11171d6ec477",
+  "archived_source_snapshot_sha256": "8723a38131253c3021f547e4842091b743aee136834694a61e1ddfa1c522d263",
+  "archived_model_sha256": "c9cfc44d079702ad5a297bea55fb57521819de27e39ee57850e6e940ca1ca192",
+  "optimized_model_sha256": "06101f0a4f06340ab4090a1cc3cce12f9ce7b875d2c27373bfc778196b627a72",
+  "analysis_source_sha256": "387edd416ce8751811b7d9280de6760c15897b34a86cf102c6a98522ac22aa5c",
+  "torch_version": "2.9.1+rocm7.2.1",
+  "threads": 4,
+  "sample_queries_per_direction": 128,
+  "sample_candidates_per_query": 15000,
+  "sample_max_absolute_candidate_score_difference": 0.0,
+  "identical_full_query_ndcg": true,
+  "full_queries": 5108,
+  "identical_full_filtered_ranks": true,
+  "filtered_triples": 7685,
+  "identical_filtered_metrics": true,
+  "selection_distinct_ndcg_at_10": 0.0198061376161033,
+  "filtered_metrics": {
+    "head": {
+      "mrr": 0.04368288069963455,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.051008458035133375,
+      "hits_at_10": 0.06662329212752115
+    },
+    "tail": {
+      "mrr": 0.04306913539767265,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.048796356538711776,
+      "hits_at_10": 0.06454131424853611
+    },
+    "both": {
+      "mrr": 0.04337600618600845,
+      "hits_at_1": 0.02797657774886142,
+      "hits_at_3": 0.04990240728692258,
+      "hits_at_10": 0.06558230318802863
+    }
+  },
+  "timings": {
+    "archived": {
+      "query_ndcg_seconds": 8.706725100000767,
+      "filtered_ranking_seconds": 26.081404000000475
+    },
+    "optimized": {
+      "query_ndcg_seconds": 2.110981800004083,
+      "filtered_ranking_seconds": 7.454854800002067
+    }
+  }
+}
