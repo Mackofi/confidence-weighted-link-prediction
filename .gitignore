@@ -14,7 +14,11 @@ data/processed/**/*.tsv
 sources/
 docs/
 msc-onlab1/
-research/
+# Weekly working memos stay private; the report is self-contained. The research
+# scripts, the protocol and the preregistrations are published because
+# src/prepare_data.py, the tests and the locked evaluation depend on them.
+research/*_memo.md
+research/test
 
 # The report source/PDF contain personal data (Neptun code) and stay private;
 # the generated tables, figures and numbers are published.

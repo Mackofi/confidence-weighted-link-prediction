@@ -226,6 +226,7 @@ szerkeszteni. A generátorhoz előbb a fenti `src.prepare_data` parancs kell.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-report.txt
+.\.venv\Scripts\python.exe research\week12_report_artifacts.py
 Set-Location report
 tectonic --keep-logs szabo_gergo_onlab2_beszamolo.tex
 Set-Location ..
